@@ -8,6 +8,8 @@
 ![PySide6](https://img.shields.io/badge/GUI-PySide6-41CD52?style=flat-square&logo=qt&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-purple?style=flat-square)
 ![Version](https://img.shields.io/badge/version-0.0.2-orange)
+[![Downloads](https://img.shields.io/github/downloads/imanshirani/Camera-Rig-Controller-PRO/total?label=downloads&color=red)](https://github.com/imanshirani/Camera-Rig-Controller-PRO/releases/latest)
+
 ![AI](https://img.shields.io/badge/AI-Claude%20%7C%20Ollama%20%7C%20LM%20Studio-8A2BE2?style=flat-square)
 
 
